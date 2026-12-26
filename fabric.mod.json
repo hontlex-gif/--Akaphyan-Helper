@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "akaphyan_helper",
+  "version": "${version}",
+  "name": "Akaphyan.helper",
+  "description": "Client-side utility HUD and trap preview for Minecraft 1.21.4.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["ru.akaphyan.helper.AkaphyanHelperClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
